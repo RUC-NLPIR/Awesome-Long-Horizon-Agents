@@ -691,6 +691,7 @@ To make the notion of "horizon" concrete, [METR](https://arxiv.org/abs/2503.1449
 - **`arXiv 2025`** DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research. [[paper](https://arxiv.org/pdf/2511.19399)] [[code](https://github.com/rlresearch/dr-tulu)]
 - **`ACL 2026`** OpenRubrics: Towards Scalable Synthetic Rubric Generation for Reward Modeling and LLM Alignment. [[paper](https://aclanthology.org/2026.acl-long.791.pdf)] [[code](https://huggingface.co/OpenRubrics/models)]
 - **`ACL 2026`** CriticSearch: Fine-Grained Credit Assignment for Search Agents via a Retrospective Critic. [[paper](https://aclanthology.org/2026.findings-acl.596.pdf)]
+- **SPADER** — Estimates step-level advantages from aligned peer search trajectories for multi-answer QA.<br/>![venue](https://img.shields.io/badge/EMNLP%202026-555?style=flat-square) [![arXiv](https://img.shields.io/badge/arXiv-2606.00593-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.00593) [![stars](https://img.shields.io/github/stars/KhanCold/spader?style=flat-square&logo=github&label=%E2%98%85&color=444)](https://github.com/KhanCold/spader)
 - **`arXiv 2025`** ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents. [[paper](https://arxiv.org/abs/2511.07685)]
 - **`arXiv 2025`** R3: Robust Rubric-Agnostic Reward Models. [[paper](https://arxiv.org/abs/2505.13388)]
 - **`arXiv 2025`** Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains. [[paper](https://arxiv.org/abs/2507.17746)]
