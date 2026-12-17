@@ -277,6 +277,7 @@ To make the notion of "horizon" concrete, [METR](https://arxiv.org/abs/2503.1449
 - **`arXiv 2026`** Toward Generalist Autonomous Research via Hypothesis-Tree Refinement. [[paper](https://arxiv.org/abs/2606.11926)]
 - **`arXiv 2026`** Verified Multi-Agent Orchestration: A Plan-Execute-Verify-Replan Framework for Complex Query Resolution. [[paper](https://arxiv.org/abs/2603.11445)]
 - **`arXiv 2026`** Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy. [[paper](https://arxiv.org/abs/2606.24177)] [[code](https://github.com/AutoResearch-Factory/Agon)]
+- **`arXiv 2026`** AION: Next-Generation Tasks and Practical Harness for Time Series. [[paper](https://arxiv.org/abs/2605.25045)] [[code](https://github.com/ztxtech/aion)]
 
 **Branching Workflows**
 - **`NeurIPS 2023`** Tree of Thoughts: Deliberate Problem Solving with Large Language Models. [[paper](https://arxiv.org/abs/2305.10601)] [[code](https://github.com/princeton-nlp/tree-of-thought-llm)]
