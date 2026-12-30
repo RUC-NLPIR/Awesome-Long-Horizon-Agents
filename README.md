@@ -730,6 +730,7 @@ To make the notion of "horizon" concrete, [METR](https://arxiv.org/abs/2503.1449
 - **`arXiv 2025`** On-Policy RL with Optimal Reward Baseline. [[paper](https://arxiv.org/abs/2505.23585)]
 - **`arXiv 2025`** PORTool: Tool-Use LLM Training with Rewarded Tree. [[paper](https://arxiv.org/abs/2510.26020)]
 - **`arXiv 2017`** Proximal Policy Optimization Algorithms. [[paper](https://arxiv.org/abs/1707.06347)]
+- **`arXiv 2026`** Tail-Likelihood Reinforcement Learning. [[paper](https://arxiv.org/abs/2609.02987)] [[code](https://github.com/Zanette-Labs/TailRL)]
 
 **Sampling Strategy**
 - **`NeurIPS 2025`** WebDancer: Towards Autonomous Information Seeking Agency. [[paper](https://arxiv.org/abs/2505.22648)] [[code](https://github.com/Alibaba-NLP/DeepResearch)]
