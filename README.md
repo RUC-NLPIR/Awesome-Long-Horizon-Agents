@@ -169,6 +169,8 @@ We formalize a long-horizon agent as a base policy coupled to a surrounding harn
 
 To make the notion of "horizon" concrete, [METR](https://arxiv.org/abs/2503.14499) measures capability as the length of tasks an agent can complete at a fixed success rate (e.g., the 50%-task-completion time horizon), giving an empirical yardstick that separates long-horizon agency from adjacent notions such as long-running execution, autonomy, and self-evolution.
 
+- **`arXiv 2026`** How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents. [[paper](https://arxiv.org/abs/2612.43913)]
+
 ---
 
 ## <img src="assets/icons/evolution.png" height="30" align="top"/> Evolution: From Prompting to Runtime
